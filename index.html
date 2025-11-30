@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mockup</title>
+  <style>
+    body {
+      margin: 0;
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .mockup-wrap {
+      position: relative;
+      width: 95vw;       /* 화면 전체 비율대로 크게 */
+      max-width: 2000px; /* 너무 커지는 것 방지 */
+    }
+
+    .mockup-wrap img {
+      width: 100%;
+      display: block;
+    }
+
+    .mockup-wrap iframe {
+  position: absolute;
+  top: 21.5%;
+  left: 20.3%;
+  width: 60.5%;
+  height: 47.05%;
+  border: none;
+}
+
+  </style>
+</head>
+
+<body>
+  <div class="mockup-wrap">
+    <img src="mdex-mockup.png" />
+    <iframe src="https://m-dex.vercel.app/"></iframe>
+  </div>
+</body>
+</html>
